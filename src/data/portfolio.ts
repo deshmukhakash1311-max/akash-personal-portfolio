@@ -8,6 +8,9 @@ export const PROFILE = {
   location: 'Pune, India',
   githubUrl: 'https://github.com/deshmukhakash1311-max',
   githubHandle: '@deshmukhakash1311-max',
+  linkedinUrl: 'https://www.linkedin.com/in/akash-deshmukh-88205678/',
+  linkedinLabel: 'linkedin.com/in/akash-deshmukh-88205678',
+  email: 'deshmukh.akash@hotmail.com',
 } as const;
 
 export const NAV_LINKS = [
