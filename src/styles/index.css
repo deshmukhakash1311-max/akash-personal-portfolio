@@ -576,6 +576,56 @@ svg {
   background: var(--cyan);
 }
 
+.hero-portrait-frame {
+  position: relative;
+  border-radius: 14px;
+  border: 1px solid rgba(163, 230, 53, 0.25);
+  background: #070a0d;
+  overflow: hidden;
+  aspect-ratio: 4 / 4.25;
+  margin-bottom: 18px;
+}
+
+.hero-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  filter: contrast(1.04) saturate(0.95);
+  transition: transform 0.6s var(--ease);
+}
+
+.hero-visual:hover .hero-portrait-img {
+  transform: scale(1.03);
+}
+
+.hero-portrait-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(7, 9, 11, 0.08) 0%,
+      rgba(7, 9, 11, 0.02) 45%,
+      rgba(7, 9, 11, 0.78) 100%
+    ),
+    radial-gradient(circle at 18% 12%, rgba(163, 230, 53, 0.12), transparent 45%),
+    radial-gradient(circle at 86% 88%, rgba(34, 211, 238, 0.16), transparent 48%);
+}
+
+.hero-portrait-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
 .hero-wave-box {
   border-radius: 14px;
   border: 1px solid var(--border);
